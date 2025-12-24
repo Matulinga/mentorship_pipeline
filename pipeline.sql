@@ -3,5 +3,6 @@ SELECT
     id,
     user_name,
     email,
-    created_at
+    created_at,
+    status
 FROM raw_users;
